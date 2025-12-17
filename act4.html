@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>LAMBORGHINI CAR'S LIST</title>
+    <style>
+        body {
+            background-color: blanchedalmond;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Navigation */
+        ul {
+            list-style: none;
+            margin: 0;
+            padding: 0 20px;
+            overflow: hidden;
+            background-color: black;
+            display: flex;
+            justify-content: flex-start;
+        }
+
+        li {
+            margin-right: 10px;
+        }
+
+        li a {
+            display: block;
+            color: blanchedalmond;
+            padding: 20px;
+            text-decoration: none;
+            transition: background-color 0.3s, transform 0.3s;
+        }
+
+        li a:hover {
+            background-color: rgba(255, 3, 3, 0.2);
+            transform: scale(1.08);
+        }
+
+        /* Table */
+        table {
+            width: 95%;
+            margin: 30px auto;
+            border-collapse: collapse;
+            box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        caption {
+            margin-bottom: 10px;
+            font-size: 22px;
+            font-weight: bold;
+            text-align: center;
+            color: #333;
+        }
+
+        th, td {
+            border: 1px solid #333;
+            padding: 12px;
+            text-align: left;
+            background-color: #faf3e0;
+            transition: background-color 0.3s, transform 0.2s;
+        }
+
+        thead {
+            background-color: blanchedalmond;
+        }
+
+        tbody tr:nth-child(even) td {
+            background-color: #f2ead0;
+        }
+
+        /* Hover effect */
+        tbody tr:hover td {
+            background-color: #ffeeba;
+            transform: scale(1.02);
+            box-shadow: 0px 6px 15px rgba(0,0,0,0.15);
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Menu -->
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="Act1.html">Activity 1</a></li>
+      <li><a href="act2.html">Activity 2</a></li>
+      <li><a href="Act3.html">Activity 3</a></li>
+      <li><a href="act4.html">Activity 4</a></li>
+    </ul>
+
+    <!-- Lamborghini Table -->
+    <table>
+        <caption>LAMBORGHINI CAR'S LIST</caption>
+        <thead>
+            <tr>
+                <th>Model Name</th>
+                <th>Release/Production Year</th>
+                <th>Type</th>
+                <th>Price (₱)</th>
+                <th>Stock Status</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Revuelto</td>
+                <td>2023</td>
+                <td>hybrid V12</td>
+                <td>$600,000</td>
+                <td>In production</td>
+            </tr>
+            <tr>
+                <td>Urus</td>
+                <td>2018</td>
+                <td>SUV</td>
+                <td>$210,000+</td>
+                <td>In production</td>
+            </tr>
+            <tr>
+                <td>Temerario</td>
+                <td>2025</td>
+                <td>Hybrid V8</td>
+                <td>TBD</td>
+                <td>In production</td>
+            </tr>
+            <tr>
+                <td>Sián FKP 37</td>
+                <td>2020–2022 (limited)</td>
+                <td>Limited hybrid</td>
+                <td>$3M</td>
+                <td>Limited</td>
+            </tr>
+            <tr>
+                <td>Countach LPI 800-4</td>
+                <td>2022 (limited)</td>
+                <td>Limited hybrid</td>
+                <td>$2.6M</td>
+                <td>Limited</td>
+            </tr>
+            <tr>
+                <td>Aventador</td>
+                <td>2011</td>
+                <td>V12</td>
+                <td>Historic pricing</td>
+                <td>Discontinued</td>
+            </tr>
+            <tr>
+                <td>Gallardo</td>
+                <td>2003</td>
+                <td>V10</td>
+                <td>Historic pricing</td>
+                <td>Discontinued</td>
+            </tr>
+            <tr>
+                <td>Murciélago</td>
+                <td>2001</td>
+                <td>V12</td>
+                <td>Historic pricing</td>
+                <td>Discontinued</td>
+            </tr>
+            <tr>
+                <td>Diablo</td>
+                <td>1990</td>
+                <td>V12</td>
+                <td>Historic pricing</td>
+                <td>Discontinued</td>
+            </tr>
+            <tr>
+                <td>LM002</td>
+                <td>1986</td>
+                <td>V12 SUV</td>
+                <td>Historic pricing</td>
+                <td>Discontinued</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>

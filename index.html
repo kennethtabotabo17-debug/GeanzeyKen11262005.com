@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Home</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: blanchedalmond;
+    }
+
+    /* Navigation */
+    ul {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      background-color: black;
+      display: flex;
+      justify-content: flex-start;
+    }
+
+    li {
+      margin-right: 10px;
+    }
+
+    li a {
+      display: block;
+      color: blanchedalmond;
+      padding: 18px 22px;
+      text-decoration: none;
+      font-size: 16px;
+      transition: background-color 0.3s, transform 0.3s;
+    }
+
+    li a:hover {
+      background-color: rgba(255, 3, 3, 0.2);
+      transform: scale(1.08);
+    }
+
+    /* Home content */
+    .home {
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .home h1 {
+      font-size: 46px;
+      margin-bottom: 10px;
+      animation: fadeIn 2s ease;
+    }
+
+    .home h2 {
+      font-size: 28px;
+      color: #444;
+      margin-bottom: 30px;
+      animation: fadeIn 2.5s ease;
+    }
+
+    /* Profile image */
+    .profile {
+      width: 400px;
+      border-radius: 20px;
+      transition: transform 0.4s ease, box-shadow 0.4s ease, filter 0.4s ease;
+      cursor: pointer;
+      border: 5px solid #333;
+    }
+
+    .profile:hover {
+      transform: scale(1.15) rotate(3deg);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+      filter: brightness(1.1);
+    }
+
+    /* Simple text fade-in */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .footer {
+      margin-top: 40px;
+      color: #555;
+      font-size: 14px;
+      animation: fadeIn 3s ease;
+    }
+  </style>
+
+</head>
+<body>
+
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="Act1.html">Activity 1</a></li>
+    <li><a href="act2.html">Activity 2</a></li>
+    <li><a href="Act3.html">Activity 3</a></li>
+    <li><a href="act4.html">Activity 4</a></li>
+  </ul>
+
+  <div class="home">
+    <h1>Welcome to My Website</h1>
+    <h2>John Kenneth Tabotabo</h2>
+
+    <img src="Ken.jpg" alt="My Photo" class="profile">
+
+    <div class="footer">
+      <p>BSCS-1 | Web Development Activity</p>
+    </div>
+  </div>
+
+</body>
+</html>

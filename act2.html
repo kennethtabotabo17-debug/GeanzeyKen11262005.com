@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>About Me</title>
+
+<style>
+    body {
+        background-color: blanchedalmond;
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+    }
+
+    
+    ul {
+      list-style-type: none;
+      margin: 0;
+      padding: 0 20px;
+      background-color: black;
+      display: flex;
+      justify-content: flex-start;
+    }
+
+    li {
+      margin-right: 10px;
+    }
+
+    li a {
+      display: block;
+      color: blanchedalmond;
+      padding: 20px;
+      text-decoration: none;
+      transition: background-color 0.3s, transform 0.3s;
+    }
+
+    li a:hover {
+      background-color: rgba(255,3,3,0.2);
+      transform: scale(1.08);
+    }
+
+    
+    h1, h2, h3 {
+      margin-left: 20px;
+      color: #333;
+    }
+
+    
+    p, .white-text {
+      margin-left: 20px;
+      font-size: 18px;
+      color: white;
+      text-shadow: 1px 1px 3px #000;
+    }
+
+    a {
+      color: lightblue;
+      text-decoration: underline;
+    }
+
+  
+    .profile {
+        display: block;
+        margin: 20px auto;
+        width: 300px;
+        border-radius: 15px;
+        border: 4px solid #333;
+        transition: transform 0.4s ease, box-shadow 0.4s ease, filter 0.4s ease;
+    }
+
+    .profile:hover {
+        transform: scale(1.1) rotate(3deg);
+        box-shadow: 0px 15px 30px rgba(0,0,0,0.4);
+        filter: brightness(1.1);
+    }
+
+ 
+    .info-list {
+        margin-left: 40px;
+        font-size: 18px;
+        list-style: none;
+        padding: 0;
+    }
+
+    .info-list li {
+        margin-bottom: 8px;
+        padding: 8px;
+        width: fit-content;
+        border-radius: 5px;
+        transition: transform 0.3s, background-color 0.3s;
+        color: white;
+        text-shadow: 1px 1px 3px #000;
+    }
+
+    .info-list li:hover {
+        transform: scale(1.05);
+        background-color: rgba(255,255,255,0.3);
+        box-shadow: 0px 6px 12px rgba(0,0,0,0.2);
+    }
+
+</style>
+</head>
+
+<body>
+
+  
+  <ul>
+    <li><a href="index.html">Home</a></li> 
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="Act1.html">Activity 1</a></li>
+    <li><a href="act2.html">Activity 2</a></li>
+    <li><a href="Act3.html">Activity 3</a></li>
+    <li><a href="act4.html">Activity 4</a></li>
+  </ul>
+
+  <h1>Hello! I am Ken..</h1>
+
+  <img src="Ken.jpg" class="profile" alt="Ken">
+
+  <p class="white-text">This is my first HTML. I am here to learn coding.</p>
+  <p class="white-text">I am using this web to learn coding.  
+     <a href="https://www.w3schools.com/" target="_blank">https://www.w3schools.com/</a>
+  </p>
+
+  <h2>About Me</h2>
+  <ul class="info-list">
+    <li>Full Name: Tabotabo, John Kenneth R.</li>
+    <li>I was born on November 26, 2005</li>
+    <li>My Zodiac Sign is Sagittarius</li>
+    <li>I'm Year of the Rooster</li>
+    <li>Status: In relationship</li>
+  </ul>
+
+  <h2>My Favorite Food</h2>
+  <ul class="info-list">
+    <li>Chicken Pastil</li>
+    <li>Sandwich and Burger</li>
+    <li>Adobo</li>
+  </ul>
+
+  <h3>Hobbies</h3>
+  <ul class="info-list">
+    <li>Singing</li>
+    <li>Guitar</li>
+    <li>Voice Dubbing</li>
+    <li>Eating</li>
+    <li>Watching Movies</li>
+    <li>Fashion</li>
+  </ul>
+
+</body>
+</html>

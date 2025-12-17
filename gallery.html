@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Gallery</title>
+   <style>
+        body {
+            background-color: blanchedalmond;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Navigation menu */
+        ul {
+            list-style-type: none;
+            margin: 20px;
+            padding: 0px 20px;
+            overflow: hidden;
+            background-color: black;
+            display: flex;
+            justify-content: flex-start; /* left‑aligned menu */
+        }
+
+        li {
+            margin-right: 10px;
+        }
+
+        li a {
+            display: block;
+            color: blanchedalmond;
+            padding: 20px;
+            text-decoration: none;
+        }
+
+        li a:hover {
+            background-color: rgba(255,3,3,0.2);
+        }
+
+        h1 {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        /* Gallery grid */
+        .gallery-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .gallery-item {
+            width: 280px; 
+            height: 200px;
+            overflow: hidden;
+            border: 3px solid #333;
+            border-radius: 10px;
+            background-color: #fff;
+            cursor: pointer;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-8px) scale(1.05);
+            box-shadow: 0px 15px 25px rgba(0,0,0,0.30);
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.12);
+        }
+   </style>
+</head>
+<body>
+
+    <!-- Navigation Menu -->
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="Act1.html">Activity 1</a></li>
+        <li><a href="act2.html">Activity 2</a></li>
+        <li><a href="Act3.html">Activity 3</a></li>
+        <li><a href="act4.html">Activity 4</a></li>
+    </ul>
+
+    <h1>Welcome To My Gallery</h1>
+
+    <div class="gallery-container">
+
+        <div class="gallery-item">
+            <img src="Cert.jpg" alt="Certificate">
+        </div>
+
+        <div class="gallery-item">
+            <img src="Ken.jpg" alt="Photo 1">
+        </div>
+
+        <div class="gallery-item">
+            <img src="ken1.jpg" alt="Photo 2">
+        </div>
+
+        <div class="gallery-item">
+            <img src="Ken2.jpg" alt="Photo 3">
+        </div>
+
+        <div class="gallery-item">
+            <img src="ken3.jpg" alt="Photo 4">
+        </div>
+
+        <div class="gallery-item">
+            <img src="ken4.jpg" alt="Photo 5">
+        </div>
+
+        <div class="gallery-item">
+            <img src="ken5.jpg" alt="Photo 5">
+        </div>
+
+        <div class="gallery-item">
+            <img src="ken6.jpg" alt="Photo 5">
+        </div>
+
+        <div class="gallery-item">
+            <img src="ken7.jpg" alt="Photo 5">
+        </div>
+
+        <div class="gallery-item">
+            <img src="ken8.jpg" alt="Photo 5">
+        </div>
+
+        <div class="gallery-item">
+            <img src="ken9.jpg" alt="Photo 5">
+        </div>
+
+        <div class="gallery-item">
+            <img src="ken11.jpg" alt="Photo 5">
+        </div>
+
+        <div class="gallery-item">
+            <img src="ken10.jpg" alt="Photo 5">
+        </div>
+
+        <div class="gallery-item">
+            <img src="ken12.jpg" alt="Photo 5">
+        </div>
+
+        <div class="gallery-item">
+            <img src="ken13.jpg" alt="Photo 5">
+        </div>
+
+        <div class="gallery-item">
+            <img src="ken14.jpg" alt="Photo 5">
+        </div>
+
+        <div class="gallery-item">
+            <img src="ken15.jpg" alt="Photo 5">
+        </div>
+
+        <div class="gallery-item">
+            <img src="ken16.jpg" alt="Photo 5">
+        </div>
+
+        <div class="gallery-item">
+            <img src="ken17.jpg" alt="Photo 5">
+        </div>
+
+        <div class="gallery-item">
+            <img src="ken18.jpg" alt="Photo 5">
+        </div>
+
+        <div class="gallery-item">
+            <img src="ken19.jpg" alt="Photo 5">
+        </div>
+
+        <div class="gallery-item">
+            <img src="ken20.jpg" alt="Photo 5">
+        </div>
+
+         <div class="gallery-item">
+            <img src="ken21.jpg" alt="Photo 5">
+        </div>
+
+         <div class="gallery-item">
+            <img src="ken22.jpg" alt="Photo 5">
+        </div>
+
+
+
+
+
+
+
+
+    </div>
+
+</body>
+</html>
